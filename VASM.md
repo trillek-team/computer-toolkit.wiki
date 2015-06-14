@@ -52,7 +52,7 @@ When building an executable from several assembler sources, you need VLINK linke
 ```
 Link the objects into the final executable test while stripping all symbol information from it:
 ```
-   vlink -o output.bin -b rawbin1 test1.o test2.o -M > test.map
+   vlink test1.o test2.o -brawbin1 -o output.bin -M > test.map
 ```
 
 # Directives
