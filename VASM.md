@@ -37,18 +37,18 @@ Empty sections and other unused data are deleted to achieve a size-optimized out
 
 To, assemble the source text test.asm and create an binary raw file:
 ```
-   vasmtr3200 test.asm -dotdir -Fbin -o test.bin
+   vasm-tr3200 test.asm -dotdir -Fbin -o test.bin
 ```
 To, assemble the source text test.asm and create an binary raw file and a list file :
 ```
-   vasmtr3200 test.asm -dotdir -Fbin -o test.bin -L test.lst
+   vasm-tr3200 test.asm -dotdir -Fbin -o test.bin -L test.lst
 ```
 ## Building an executable from several modules
 
 When building an executable from several assembler sources, you need VLINK linker to link the object modules into the final executable. Assemble your sources:
 ```
-   vasmtr3200 -dotdir -Fvobj -o test1.o test1.asm
-   vasmtr3200 -dotdir -Fvobj -o test2.o test2.asm
+   vasm-tr3200 -dotdir -Fvobj -o test1.o test1.asm
+   vasm-tr3200 -dotdir -Fvobj -o test2.o test2.asm
 ```
 Link the objects into the final executable test while stripping all symbol information from it:
 ```
